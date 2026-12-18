@@ -1,6 +1,6 @@
 # Antigravity Rescue · 救活基米奈
 
-用于 **Windows 版 Google Antigravity 桌面端**的中文 Codex 技能。适合排查网页能打开、桌面端却无法对话，或模型请求提示 `User location is not supported` 的情况。
+用于 **Windows 版 Google Antigravity 桌面端**的中文 Codex 技能。适合排查网页能打开、桌面端却无法对话，或模型请求提示 `400: User location is not supported` 的情况。
 
 仓库包含 [Codex 排障流程](SKILL.md) 和 [PowerShell 只读诊断脚本](scripts/inspect.ps1)。**不包含一键启动器、代理节点或 Antigravity CLI。**
 
