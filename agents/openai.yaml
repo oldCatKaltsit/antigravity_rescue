@@ -1,0 +1,4 @@
+interface:
+  display_name: "救活基米奈 · Antigravity 网络排障"
+  short_description: "排查 Windows 版 Antigravity 地区错误，验证真实模型回复与后台代理路径"
+  default_prompt: "用 $antigravity-rescue 检查基米奈为何连不上，先只读诊断，再按授权修复并验证。"
